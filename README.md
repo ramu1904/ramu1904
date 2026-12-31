@@ -166,12 +166,12 @@ I enjoy working across the AI engineering stack — from designing retrieval pip
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ramu1904&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramu1904&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=ramu1904&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ramu1904&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ramu1904&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=ramu1904&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
