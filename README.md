@@ -1,4 +1,4 @@
-# Hi there, I'm Ramu R. Nayak 👋
+# Hi there, I'm Ramu 👋
 
 <h3 align="center">AI Engineer | Generative AI | Agentic AI | LLM Applications</h3>
 
