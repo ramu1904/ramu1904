@@ -13,6 +13,9 @@
   <a href="https://www.linkedin.com/in/ramu-r-nayak1904/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
+  <a href="https://www.instagram.com/itsr4m.exe?fqnt=N3NyeGlwOWI5bzNt">
+  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
   <img src="https://img.shields.io/badge/Focus-Generative%20AI-8A2BE2?style=for-the-badge" alt="Focus" />
   <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-2EA44F?style=for-the-badge" alt="Open to Opportunities" />
 </p>
