@@ -1,19 +1,10 @@
 # Hi there, I'm Ramu R. Nayak 👋
 
-\<h3 align="center">   AI Engineer | Generative AI | Agentic AI | LLM Applications \</h3>
+\<h3 align="center">AI Engineer | Generative AI | Agentic AI | LLM Applications\</h3>
 
 \<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&lines=Building+Intelligent+AI+Applications;Exploring+Agentic+AI+%26+LLM+Systems;LangChain+%7C+LangGraph+%7C+RAG+%7C+MCP;LoRA+Fine-Tuning+%7C+LLM+Evaluation;Turning+Ideas+Into+Working+AI+Systems](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=850\&lines=Building+Intelligent+AI+Applications;Exploring+Agentic+AI+%26+LLM+Systems;LangChain+%7C+LangGraph+%7C+RAG+%7C+MCP;LoRA+Fine-Tuning+%7C+LLM+Evaluation;Turning+Ideas+Into+Working+AI+Systems)" alt="Typing SVG" /> \</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/ramu1904](https://github.com/ramu1904)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-ramu1904-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-ramu1904-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/ramu-r-nayak1904/](https://www.linkedin.com/in/ramu-r-nayak1904/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Generative%20AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Focus-Generative%20AI-8A2BE2?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Open%20to%20Opportunities-2EA44F?style=for-the-badge](https://img.shields.io/badge/Status-Open%20to%20Opportunities-2EA44F?style=for-the-badge)" />
-\</p>
+\<p align="center">   \<a href="[https://github.com/ramu1904](https://github.com/ramu1904)">     \<img src="[https://img.shields.io/badge/GitHub-ramu1904-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-ramu1904-181717?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a>   \<a href="[https://www.linkedin.com/in/ramu-r-nayak1904/](https://www.linkedin.com/in/ramu-r-nayak1904/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />   \</a>   \<img src="[https://img.shields.io/badge/Focus-Generative%20AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Focus-Generative%20AI-8A2BE2?style=for-the-badge)" alt="Focus" />   \<img src="[https://img.shields.io/badge/Status-Open%20to%20Opportunities-2EA44F?style=for-the-badge](https://img.shields.io/badge/Status-Open%20to%20Opportunities-2EA44F?style=for-the-badge)" alt="Open to Opportunities" /> \</p>
 
 ---
 
@@ -41,21 +32,42 @@ I enjoy working across the AI engineering stack — from designing retrieval pip
 
 ### Programming & Backend
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,fastapi,flask,git,github,linux,vscode,docker](https://skillicons.dev/icons?i=python,fastapi,flask,git,github,linux,vscode,docker)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,fastapi,flask,git,github,linux,vscode,docker](https://skillicons.dev/icons?i=python,fastapi,flask,git,github,linux,vscode,docker)" alt="Programming and backend skills" />
+\</p>
 
 ### AI / Machine Learning
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn)" alt="Machine learning skills" />
+\</p>
 
-\<p>   \<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square](https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square)" />   \<img src="[https://img.shields.io/badge/SHAP-Model%20Explainability-blue?style=flat-square](https://img.shields.io/badge/SHAP-Model%20Explainability-blue?style=flat-square)" /> \</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)" alt="NumPy" />
+&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)" alt="Pandas" />
+&#x20; \<img src="[https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square](https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square)" alt="XGBoost" />
+&#x20; \<img src="[https://img.shields.io/badge/SHAP-Model%20Explainability-blue?style=flat-square](https://img.shields.io/badge/SHAP-Model%20Explainability-blue?style=flat-square)" alt="SHAP" />
+\</p>
 
 ### Generative AI & LLM Engineering
 
-\<p>   \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square\&logo=chainlink\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/LangGraph-Agentic%20Workflows-1C3C3C?style=flat-square](https://img.shields.io/badge/LangGraph-Agentic%20Workflows-1C3C3C?style=flat-square)" />   \<img src="[https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-6A5ACD?style=flat-square](https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-6A5ACD?style=flat-square)" />   \<img src="[https://img.shields.io/badge/MCP-Model%20Context%20Protocol-8A2BE2?style=flat-square](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-8A2BE2?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square\&logo=huggingface\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Transformers-LLM%20Engineering-yellow?style=flat-square](https://img.shields.io/badge/Transformers-LLM%20Engineering-yellow?style=flat-square)" />   \<img src="[https://img.shields.io/badge/LoRA-Parameter%20Efficient%20Fine--Tuning-orange?style=flat-square](https://img.shields.io/badge/LoRA-Parameter%20Efficient%20Fine--Tuning-orange?style=flat-square)" />   \<img src="[https://img.shields.io/badge/QLoRA-Quantized%20Fine--Tuning-orange?style=flat-square](https://img.shields.io/badge/QLoRA-Quantized%20Fine--Tuning-orange?style=flat-square)" />   \<img src="[https://img.shields.io/badge/RAGAS-RAG%20Evaluation-blueviolet?style=flat-square](https://img.shields.io/badge/RAGAS-RAG%20Evaluation-blueviolet?style=flat-square)" />   \<img src="[https://img.shields.io/badge/LLM%20Evaluation-Model%20Assessment-blue?style=flat-square](https://img.shields.io/badge/LLM%20Evaluation-Model%20Assessment-blue?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Model%20Evaluation-Performance%20Analysis-green?style=flat-square](https://img.shields.io/badge/Model%20Evaluation-Performance%20Analysis-green?style=flat-square)" /> \</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square\&logo=chainlink\&logoColor=white)" alt="LangChain" />
+&#x20; \<img src="[https://img.shields.io/badge/LangGraph-Agentic%20Workflows-1C3C3C?style=flat-square](https://img.shields.io/badge/LangGraph-Agentic%20Workflows-1C3C3C?style=flat-square)" alt="LangGraph" />
+&#x20; \<img src="[https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-6A5ACD?style=flat-square](https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-6A5ACD?style=flat-square)" alt="RAG" />
+&#x20; \<img src="[https://img.shields.io/badge/MCP-Model%20Context%20Protocol-8A2BE2?style=flat-square](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-8A2BE2?style=flat-square)" alt="MCP" />
+&#x20; \<img src="[https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square\&logo=huggingface\&logoColor=black)" alt="Hugging Face" />
+&#x20; \<img src="[https://img.shields.io/badge/Transformers-LLM%20Engineering-yellow?style=flat-square](https://img.shields.io/badge/Transformers-LLM%20Engineering-yellow?style=flat-square)" alt="Transformers" />
+&#x20; \<img src="[https://img.shields.io/badge/LoRA-Parameter%20Efficient%20Fine--Tuning-orange?style=flat-square](https://img.shields.io/badge/LoRA-Parameter%20Efficient%20Fine--Tuning-orange?style=flat-square)" alt="LoRA" />
+&#x20; \<img src="[https://img.shields.io/badge/QLoRA-Quantized%20Fine--Tuning-orange?style=flat-square](https://img.shields.io/badge/QLoRA-Quantized%20Fine--Tuning-orange?style=flat-square)" alt="QLoRA" />
+&#x20; \<img src="[https://img.shields.io/badge/RAGAS-RAG%20Evaluation-blueviolet?style=flat-square](https://img.shields.io/badge/RAGAS-RAG%20Evaluation-blueviolet?style=flat-square)" alt="RAGAS" />
+&#x20; \<img src="[https://img.shields.io/badge/LLM%20Evaluation-Model%20Assessment-blue?style=flat-square](https://img.shields.io/badge/LLM%20Evaluation-Model%20Assessment-blue?style=flat-square)" alt="LLM Evaluation" />
+&#x20; \<img src="[https://img.shields.io/badge/Model%20Evaluation-Performance%20Analysis-green?style=flat-square](https://img.shields.io/badge/Model%20Evaluation-Performance%20Analysis-green?style=flat-square)" alt="Model Evaluation" />
+\</p>
 
 ### Databases, Retrieval & Tools
 
-\<p>   \<img src="[https://img.shields.io/badge/ChromaDB-Vector%20Database-FF6F61?style=flat-square](https://img.shields.io/badge/ChromaDB-Vector%20Database-FF6F61?style=flat-square)" />   \<img src="[https://img.shields.io/badge/BM25-Sparse%20Retrieval-green?style=flat-square](https://img.shields.io/badge/BM25-Sparse%20Retrieval-green?style=flat-square)" />   \<img src="[https://img.shields.io/badge/REST-API-black?style=flat-square](https://img.shields.io/badge/REST-API-black?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Git-Version%20Control-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-Version%20Control-F05032?style=flat-square\&logo=git\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Docker-Containerization-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-Containerization-2496ED?style=flat-square\&logo=docker\&logoColor=white)" /> \</p>
+\<p>   \<img src="[https://img.shields.io/badge/ChromaDB-Vector%20Database-FF6F61?style=flat-square](https://img.shields.io/badge/ChromaDB-Vector%20Database-FF6F61?style=flat-square)" alt="ChromaDB" />   \<img src="[https://img.shields.io/badge/BM25-Sparse%20Retrieval-green?style=flat-square](https://img.shields.io/badge/BM25-Sparse%20Retrieval-green?style=flat-square)" alt="BM25" />   \<img src="[https://img.shields.io/badge/REST-API-black?style=flat-square](https://img.shields.io/badge/REST-API-black?style=flat-square)" alt="REST API" />   \<img src="[https://img.shields.io/badge/Git-Version%20Control-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-Version%20Control-F05032?style=flat-square\&logo=git\&logoColor=white)" alt="Git" />   \<img src="[https://img.shields.io/badge/Docker-Containerization-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-Containerization-2496ED?style=flat-square\&logo=docker\&logoColor=white)" alt="Docker" /> \</p>
 
 ---
 
@@ -131,12 +143,12 @@ I enjoy working across the AI engineering stack — from designing retrieval pip
 ## 📊 GitHub Statistics
 
 \<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=ramu1904&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=ramu1904\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ramu1904&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ramu1904\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=ramu1904&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=ramu1904\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub statistics" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ramu1904&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ramu1904\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top languages" />
 \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=ramu1904&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=ramu1904\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img src="[https://streak-stats.demolab.com?user=ramu1904&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=ramu1904\&theme=tokyonight\&hide_border=true)" alt="GitHub streak" />
 \</p>
 
 ---
@@ -144,7 +156,7 @@ I enjoy working across the AI engineering stack — from designing retrieval pip
 ## 📈 Contribution Activity
 
 \<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=ramu1904&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=ramu1904\&theme=tokyo-night\&hide_border=true)" />
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=ramu1904&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=ramu1904\&theme=tokyo-night\&hide_border=true)" alt="Contribution activity graph" />
 \</p>
 
 ---
@@ -153,19 +165,8 @@ I enjoy working across the AI engineering stack — from designing retrieval pip
 
 I'm open to connecting with AI engineers, developers, recruiters, and people building interesting AI products.
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/ramu-r-nayak1904/](https://www.linkedin.com/in/ramu-r-nayak1904/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s%20Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/ramu1904](https://github.com/ramu1904)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://www.linkedin.com/in/ramu-r-nayak1904/](https://www.linkedin.com/in/ramu-r-nayak1904/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s%20Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect on LinkedIn" />   \</a>   \<a href="[https://github.com/ramu1904](https://github.com/ramu1904)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" alt="Follow on GitHub" />   \</a> \</p>
 
-\<p align="center">
-&#x20; \<i>"Building intelligent systems, one experiment at a time."\</i>
-\</p>
+\<p align="center">   \<i>"Building intelligent systems, one experiment at a time."\</i> \</p>
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my profile!
-\</p>
+\<p align="center">   ⭐ Thanks for visiting my profile! \</p>
