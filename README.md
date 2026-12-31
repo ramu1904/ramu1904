@@ -3,7 +3,7 @@
 <h3 align="center">AI Engineer | Generative AI | Agentic AI | LLM Applications</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&lines=Building+Intelligent+AI+Applications;Exploring+Agentic+AI+%26+LLM+Systems;LangChain+%7C+LangGraph+%7C+RAG+%7C+MCP;LoRA+Fine-Tuning+%7C+LLM+Evaluation;Turning+Ideas+Into+Working+AI+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&lines=Building+Intelligent+AI+Applications;Exploring+Agentic+AI+%26+LLM+Systems;LangChain+%7C+LangGraph+%7C+RAG+%7C+MCP;Turning+Ideas+Into+Working+AI+Systems" alt="Typing SVG" />
 </p>
 
 <p align="center">
