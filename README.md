@@ -54,7 +54,7 @@ I enjoy working across the AI engineering stack — from designing retrieval pip
 ### AI / Machine Learning
 
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,pandas,numpy,databricks" alt="Machine learning skills" />
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" alt="Machine learning skills" />
 </p>
 
 <p>
