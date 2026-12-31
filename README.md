@@ -48,7 +48,7 @@ I enjoy working across the AI engineering stack — from designing retrieval pip
 ### Programming & Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,git,github,linux,vscode,docker" alt="Programming and backend skills" />
+  <img src="https://skillicons.dev/icons?i=python,html,c,mysql,fastapi,flask,git,github,linux,vscode,docker" alt="Programming and backend skills" />
 </p>
 
 ### AI / Machine Learning
