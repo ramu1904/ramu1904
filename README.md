@@ -79,6 +79,7 @@ I enjoy working across the AI engineering stack — from designing retrieval pip
 ### Databases, Retrieval & Tools
 
 <p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/ChromaDB-Vector%20Database-FF6F61?style=flat-square" alt="ChromaDB" />
   <img src="https://img.shields.io/badge/BM25-Sparse%20Retrieval-green?style=flat-square" alt="BM25" />
   <img src="https://img.shields.io/badge/REST-API-black?style=flat-square" alt="REST API" />
