@@ -18,6 +18,7 @@
   </a>
   <img src="https://img.shields.io/badge/Focus-Generative%20AI-8A2BE2?style=for-the-badge" alt="Focus" />
   <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-2EA44F?style=for-the-badge" alt="Open to Opportunities" />
+  <img src="https://img.shields.io/badge/Open%20To-Entry--Level%20AI%20Roles-2EA44F?style=for-the-badge" alt="Open to Entry-Level AI Roles" />
 </p>
 
 ---
